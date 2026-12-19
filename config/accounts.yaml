@@ -1076,3 +1076,6 @@ accounts:
 - platform: instagram
   username: i_haveatree
   name: i_haveatree
+- platform: instagram
+  username: rony_cnr
+  name: rony_cnr
